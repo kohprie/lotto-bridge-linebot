@@ -27,3 +27,4 @@ npm start
 ## Deploy
 - ใช้ PM2, systemd, Docker ได้ตามถนัด
 # niranam
+# lotto-bridge-linebot
