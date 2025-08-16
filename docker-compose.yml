@@ -1,0 +1,13 @@
+version: "3.8"
+services:
+  lotto-bridge:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - UPSTREAM_URL=${UPSTREAM_URL}
+      - REFRESH_MS=${REFRESH_MS}
+      - CHANNEL_ACCESS_TOKEN=${CHANNEL_ACCESS_TOKEN}
+      - CHANNEL_SECRET=${CHANNEL_SECRET}
+    restart: unless-stopped
